@@ -1,0 +1,37 @@
+import BoundaryArea
+
+/- 只检查公开声明。若依赖某个私有辅助引理，其公理依赖会一并列出。 -/
+#print axioms BoundaryArea.cancel_normal
+#print axioms BoundaryArea.divergence_bound
+#print axioms BoundaryArea.deriv_g6
+#print axioms BoundaryArea.g6_lower
+#print axioms BoundaryArea.identity4
+#print axioms BoundaryArea.identity6
+#print axioms BoundaryArea.endpoint4
+#print axioms BoundaryArea.endpoint6
+#print axioms BoundaryArea.area_one_pole
+#print axioms BoundaryArea.area4
+#print axioms BoundaryArea.area6
+#print axioms BoundaryArea.area_and_equality
+#print axioms BoundaryArea.area4_and_equality
+#print axioms BoundaryArea.area6_and_equality
+#print axioms BoundaryArea.exchange
+#print axioms BoundaryArea.glue
+#print axioms BoundaryArea.short5
+#print axioms BoundaryArea.short7
+#print axioms BoundaryArea.pair5
+#print axioms BoundaryArea.pair7
+#print axioms BoundaryArea.mean8
+#print axioms BoundaryArea.exchange8
+#print axioms BoundaryArea.exchange8_long
+#print axioms BoundaryArea.weight8
+#print axioms BoundaryArea.pair8
+#print axioms BoundaryArea.matrix_lower
+#print axioms BoundaryArea.matrix_identity
+#print axioms BoundaryArea.matrix_comparison
+#print axioms BoundaryArea.joint8
+#print axioms BoundaryArea.W_counterexample
+#print axioms BoundaryArea.long8_last
+#print axioms BoundaryArea.pair_integral
+#print axioms BoundaryArea.pair_area
+#print axioms BoundaryArea.chord_area

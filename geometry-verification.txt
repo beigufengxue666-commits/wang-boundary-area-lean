@@ -1,0 +1,1334 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Reading 63 external imports for 312 local modules
+Shared generated theorem with identical type tangentCoordChange.congr_simp
+Shared generated theorem with identical type PiLp.normedAddCommGroup.congr_simp
+PASS. Lean kernel replay for 312 modules, 3349 replayed declarations in the dependency closure, 2397 theorem entries including auxiliary declarations.
+Three Lean 4.24.0 audit runs. 856 public declarations in the first group, 146 in the second, remaining declarations in the last group.
+Recompiled dependency: BoundaryArea/Ricci.lean in BoundaryArea/TangentMetric.lean. Both source hashes unchanged since the previous audit. Proofs checked again by Lean kernel replay.
+Recompiled dependency: BoundaryArea/Shot.lean in BoundaryArea/Scan.lean. Both source hashes unchanged since the previous audit. Proofs checked again by Lean kernel replay.
+Recompiled dependency: BoundaryArea/Ricci.lean in BoundaryArea/GeometricData.lean. Both source hashes unchanged since the previous audit. Proofs checked again by Lean kernel replay.
+'BoundaryArea.cancel_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.divergence_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.deriv_g6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.g6_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.identity4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.identity6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.endpoint4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.endpoint6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.area_one_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.area4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.area6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.area_and_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.area4_and_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.area6_and_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.short5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.short7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.pair5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.pair7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.mean8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.exchange8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.exchange8_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.weight8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.pair8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.matrix_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.matrix_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.matrix_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.joint8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.W_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.long8_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.pair_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.pair_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.chord_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.hemi_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.equator_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.reflected_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.hemi_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.hemi_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Near.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Near.le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.convex_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.maximal_straight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.add_to_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.closed_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.no_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Divisible.segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.approximate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.minimizing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.minimum_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.chart_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.open_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.dense_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Barrier.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Barrier.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.ShortCharts.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.ShortCharts.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.ShortCharts.segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.inside_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.ball_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.unique_straight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.PolarImage.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.PolarImage.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.PolarImage.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.PolarImage.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.completion_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Fan.good_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Fan.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Fan.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Fan.maps_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Fan.closed_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Fan.maps_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Fan.open_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.round_of_polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Round.hausdorff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.FirstOrder.le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.FirstOrder.on_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.InverseChart.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.InverseChart.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.local_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Fan.round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.distortion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.inverse_of_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.ChartDifferential.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.ChartDifferential.estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.pole_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Fan.charts_of_differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Flow.closed_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Flow.sublength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Flow.straight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Flow.star_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Flow.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Polar.closed_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Polar.charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.diff_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.divide_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.divide_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.divideD_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.SecondAtMinimum.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.index_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.diff_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Density.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Density.second_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Density.at_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.action_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.MD.transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.MD.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.MD.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.MD.const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.MD.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.MD.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.MD.det_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.MD.det_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.MD.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.MD.inv_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.MD.local_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.MD.div_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.trace_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.trace_square_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.trace_square_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.anti_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.const_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.second_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.r_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.r_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.riccati' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.wronskian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.shape_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.q_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.q_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.q_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.trace_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.laplace_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.density_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.density_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.density_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.density_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.jac_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.jac_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.density_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.R_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.matrix_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Frame.jac_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Variation.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Variation.jac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Variation.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Variation.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Variation.velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Variation.accel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Variation.normalized_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Variation.original_jac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.system_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.system_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.zero_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.MD.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rays.mw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rays.finiteW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rays.ae_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rays.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rays.integrable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rays.integral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rays.pull_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rays.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rays.constant_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.orth_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.ExitBlocks.det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.RegularExit.det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.ExitBlocks.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Variation.velocity_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.dot_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.dot_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Variation.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Variation.no_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Variation.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Variation.regular_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Variation.term_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Variation.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.Variation.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Admissible.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Bending.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.null_on_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.subspace_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.boundary_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.chart_local_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.chart_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Parametrization.patch_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Parametrization.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Parametrization.ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cut.Touch.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cut.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cut.noncritical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cut.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cut.CommonODE.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cut.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cut.label_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cut.support_from_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cut.distance_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cut.Arrival.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cut.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Slices.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.ConvexForm.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.ConvexForm.diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.ConvexForm.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.ConvexForm.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.BoundaryJet.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.DirectionJet.trace_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.DirectionJet.column_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.DirectionJet.divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.DirectionJet.jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.drop_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.drop_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.dot_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.drop_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.drop_open_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.plane_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.sphere_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.sphere_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.equator_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.reverse_fatou' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.integrable_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Smoothing.flux_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Smoothing.cut_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Smoothing.weak_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Two.ae_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Two.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Two.area_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Two.angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Two.all_rays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Two.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Corresponds.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Areas.converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.pair_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.facing_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.antipode_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.dir_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.dir_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.half_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.shifted_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.comparison4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.comparison6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.select_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Fan.all_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Shot.length_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Shot.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Shot.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Shot.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Shot.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Shot.exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Shot.jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Shot.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Shot.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Curvature.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Atlas.move_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Atlas.Patch.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Atlas.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Atlas.ExitAtlas.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Atlas.glue_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Atlas.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Atlas.Cover.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.local_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.Change.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.Change.local_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.Change.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.strict_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.coordinate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.Charts.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.Charts.open_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.weight_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.Differential.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.Differential.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.RegularMap.differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.measurable_default' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.RegularMap.mx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.RegularMap.mw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.RegularMap.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Scan.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Scan.measured' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Scan.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Scan.jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Scan.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.model_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.model_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.round_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.scale_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.dim_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.angle_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Scan.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.total_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.entries_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.convex_of_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.entries_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Upper.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LocalBound.le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.local_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.annulus_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.Jet.vsmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.Jet.dot_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.Jet.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.Jet.flux_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.cut_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.cut_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.cut_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.cut_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.cut_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.Change.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.Component.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.Component.integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.Component.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.LocalDivergence.stokes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.choose_radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.LocalDivergence.integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.Family.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.Family.majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.Family.flux_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.Family.convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.LocalApprox.smoothing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.area4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Tensor.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Tensor.convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Defining.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.short_of_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.Jet.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Radial.DirectionJet.intrinsic_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.smooth_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.smooth_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.smooth_fderiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.smooth_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.Supported.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.smooth_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.smooth_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.smooth_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.smooth_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.smooth_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.smooth_at_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.scalar_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.second_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.SupportsOn.increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.smaller_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.smooth_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.local_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.jet_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.Assembly.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.LocalFields.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Prepared.approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.fromLocalGeometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.rescaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.RegularMap.open_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.RegularMap.inverse_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.dense_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Scan.at_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Scan.extend_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.MetricVolume.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.local_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Scan.local_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Scan.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.direct_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.direct_area4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.LocalConstruction.prepared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.geometric4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.geometric4_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.upper4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Two.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.constant_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.paired4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.paired6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.First.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.First.angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.Twice.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.path_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.path_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.rem_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.vel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.quad_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.Twice.rem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.Twice.W_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.Twice.W_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.Twice.slope_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.long5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.long7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.Profile.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.Profile.ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.angular_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.endpoint_of_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.envelope_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.envelope_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.large_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.large_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.j_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.cubic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.Profile.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.Profile.radial_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.Five.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.Seven.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.Five.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.Seven.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.Seven.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.Five.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.Seven.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.comparison5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.comparison7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.ev_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.ev_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.ev_lin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.ev_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.ev_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.ev_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.val_put' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.val_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.rows_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.val_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.testS0_0' does not depend on any axioms
+'BoundaryArea.Cert.testS0_1' does not depend on any axioms
+'BoundaryArea.Cert.positiveS0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.identityS0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.testS1_0' does not depend on any axioms
+'BoundaryArea.Cert.testS1_1' does not depend on any axioms
+'BoundaryArea.Cert.testS1_2' does not depend on any axioms
+'BoundaryArea.Cert.testS1_3' does not depend on any axioms
+'BoundaryArea.Cert.testS1_4' does not depend on any axioms
+'BoundaryArea.Cert.positiveS1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.identityS1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.testL0_0' does not depend on any axioms
+'BoundaryArea.Cert.positiveL0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.identityL0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.testL1_0' does not depend on any axioms
+'BoundaryArea.Cert.testL1_1' does not depend on any axioms
+'BoundaryArea.Cert.testL1_2' does not depend on any axioms
+'BoundaryArea.Cert.testL1_3' does not depend on any axioms
+'BoundaryArea.Cert.testL1_4' does not depend on any axioms
+'BoundaryArea.Cert.testL1_5' does not depend on any axioms
+'BoundaryArea.Cert.positiveL1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.identityL1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.w_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.deriv_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.deriv_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.psi_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.psi_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.g_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.deriv_g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.ys_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.ys_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.r_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.fs_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.fl_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.ps_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.pl_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.cont_ev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.cont_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.on_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Cert.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.ps_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.pl_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Eight.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.reilly_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.ReillyData.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.ReillyData.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.comparison8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.latitude_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.latitude_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.coordinate4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.coordinate6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.coordinate7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.Five.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.Seven.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.weight_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Odd.weight_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.normal5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.normal7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.cap_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.normal8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Main.area4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Main.area5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Main.area6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Main.area7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Main.area8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Angle.hemi_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.mean_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.mean_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.spectral_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.HessianData.jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Scaled.chord_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Scaled.chord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Scaled.jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Scaled.area4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Scaled.area5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Scaled.area6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Scaled.area7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Scaled.area8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.RoundAt.area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.ball_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.centered_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.spectral_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Model.on_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Model.dist_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Model.cont_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Model.dense_O' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Model.paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Model.zero_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Model.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Model.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Model.charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Rigidity.Model.regression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.short_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.at_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.BoundOn.union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.distance_supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Weak.distance_smoothing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.arch_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.slope_from_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.slope_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Defining.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Defining.angle_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Positive.inject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.low_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.symbols_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Positive.equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.koszul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.unique_symbols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.MetricAt.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.MetricAt.eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.MetricAt.dg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.MetricAt.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.smooth_bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.MetricAt.rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.MetricAt.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.lift_coframe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.metricAtPoint_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.metric_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.metric_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.positive_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.metricIn_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.curvature_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.alternate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.equal_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.symmetric_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.radialOn_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.operator_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.radial_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.metric4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.smooth_bilinearWithin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.regularOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.continuous_curvatureOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.MetricAt.sprayC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.MetricAt.flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.MetricAt.geodesic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.MetricAt.local_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.gammaOn_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.curvatureOn_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.metricAt_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.interiorMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.local_geodesic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.partialD_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.partialD_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.partialD_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.partialD_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.partialD_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.nabla_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.nabla_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.second_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.nabla_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.nabla_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.partialD_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.jacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.pairing_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.pairing_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.first_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.second_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.energy_accel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.MetricAt.Bsym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.MetricAt.double_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.MetricAt.tensor_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.MetricAt.radial_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.radial_sym_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.operator_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.matrix_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.symmetric_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Height.tangent_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Height.raw_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Height.raw_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Height.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Height.normal_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.slice_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.density_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.velocitySquare_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.center_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.second_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.ortho_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.ortho_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.radial_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.radial_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.sectionMatrix_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.square_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.parallel_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.parallel_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Column.equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.represents_of_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Columns.represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Columns.symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Columns.equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.TestAt.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.tests_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Tests.bending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.connection4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Height.zero_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Height.tangent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Height.shape_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Height.shape_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.halfSpace4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.standard4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Height.level_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Height.level_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.covD_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.covD_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.covD_leibniz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.metric_along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.GeodesicAt.parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.GeodesicAt.speed_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Pulls.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Pulls.connection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Pulls.push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Pulls.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Pulls.geodesic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.chart_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.interior_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.wall_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.wall_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.wall_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.finite_patches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.wall_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.boundary_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.boundary_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.covered4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.covered_upper4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.retract_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.sprayOn_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.extend_spray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.picard_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.enters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.inward_geodesic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.const_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.parallel_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.parallel_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.parallel_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.smooth_on_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.positive_on_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.metric_on_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.lift_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.metric_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.relative_pulls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.chart_pulls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.change_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.connection_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.curvature_change_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.coeff_continuity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.curvature_continuity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.curvature_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.second_change_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.connection_change_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.operator_riemann' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.riemann_in_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.field_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.field_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.field_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.field_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.field_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.field_derivative_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.nabla_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.covariant_in_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.covariant_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.covariant_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.center_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.scalar_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.covariant_leibniz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.symmetric_derivative_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.metric_rule_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.covariant_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.extend_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.symmetric_skew_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.chart_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.chart_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.chart_pull_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.bracket_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.covariant_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.covariant_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.geodesic_in_charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.manifold_inward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.manifold_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.InCharts.velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.InCharts.speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.radial_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.velocitySquare_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.first_variation_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.gauss_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.ortho_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.transverse_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.transverse_ortho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.column_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.shifted_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.scaled_implicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.regular_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.recover_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.scaled_smooth_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.pack_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.path_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.path_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.arc_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.path_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.path_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.strict_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.linear_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.path_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.path_smooth_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.path_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.choose_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.Orbit.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.Scaled.curve_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.extend_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.extend_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.integrate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.Orbit.curve_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.Scaled.end_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.Scaled.equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.Orbit.smooth_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.Orbit.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.local_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.smooth_bilinear_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.gamma_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.spray_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.runs_of_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.geodesic_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.smooth_geodesic_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.MetricAt.flow_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.IVP.Orbit.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.joint_geodesic_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.pushField_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Pulls.parametric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Pulls.straight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Pulls.ortho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Pulls.section_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Column.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Column.push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Column.recenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.Moments.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.Moments.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.Moments.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.stretch_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.stretch_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.two_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.join_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.prolong_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.glued_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.glued_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.join_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.prolong_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.prolong_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.positive_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Wall.metric_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.metricIn_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.gamma_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.curvature_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.chart_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.velocity_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.frame_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.turn_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.turn_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.turn_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.turn_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.shoot_angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.partial_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.partial_var' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Angular.speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Angular.parallel_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Angular.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Angular.start_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Angular.start_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Angular.start_dy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Angular.jacobi_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.track_geo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.launch_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Launched.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Launched.angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Launched.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Launched.speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.chart_represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.along_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.inward_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.follows_of_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.boundary_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.complete_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.chart_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.constant_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Angular.speed_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Angular.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.ortho_launch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Launched.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Launched.time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Launched.parallel_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Launched.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Launched.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Launched.matrix_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.one_from_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Launched.track_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Launched.frame_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Launched.j_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Launched.k_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Launched.w_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.extend_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.recover_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.extend_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.matrix_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.short_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Launched.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.inward_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.InwardFlow.starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.InwardFlow.entered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.InwardFlow.regular_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.InwardFlow.fixed_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.InwardFlow.represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.InwardFlow.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.InwardFlow.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.InwardFlow.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.GeodesicAt.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.actual_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.agree_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.align_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.aligned_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.boundary_columns4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.boundary_jacobi4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.capture_of_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.centered_differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.chart_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.chart_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.travel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.columns_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.strict_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.directed_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.directed_launch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.subcost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.Radius.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.Radius.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.Radius.at_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.Radius.star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.Radius.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.distance_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.distance_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.minimizing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.Radius.shortest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.Radius.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Bent.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.begins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.in_neighborhood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.stay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.ExpGerm.polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.ExpGerm.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.pull_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.radial_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.radial_geodesic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.ExpGerm.rays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.exp_from_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.exp_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.ExpGerm.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.MetricAt.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.MetricAt.normal_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.gauge_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.gauges_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Flow.mem_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Flow.Continues.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Flow.Continues.along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Flow.closed_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Flow.Single.continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Flow.Single.all_shortest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.IsContinuation.origin_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.global_flow4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.IsContinuation.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.openChart_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.center_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.interior_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.InwardFlow.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.InwardFlow.unit_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.InwardFlow.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.InwardFlow.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.InwardFlow.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.InwardFlow.section_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.ball_of_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.local_polar4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.inverse_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.unit_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.log_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.log_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.metric_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.gauges_from' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.moving_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.wall_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.metric_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.no_extension4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.normal_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalData.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalData.initial_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalData.initial_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalData.ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalData.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.normal_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.inv_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.inverse_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.inverse_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.tilt_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.ExpGerm.gauss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.polar_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.polar_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.polar_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.polar_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.turn_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.polar_angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.align_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.split_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.split_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.image_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.polar_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.polar_jacobi4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.pole_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Captures.trajectory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.IsPoleBall.trajectory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.IsPoleBall.origin_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.pull_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.cancel_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Launched.polar_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.rays_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.segment_geodesic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.segment_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.inward_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.chord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Flow.Continues.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Flow.Continues.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Flow.single_of_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Positive.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Positive.cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.soft_norm_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.soft_norm_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.NormalDisk.start_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.start_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.fixed_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.GoodRay.speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.tilt_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.tilt_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.tilt_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.rephase_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.SegmentSolution.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.rephase_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Flow.closed_trajectories' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.Flow.Continues.truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.UnitSegment.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.UnitSegment.forwards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.UnitSegment.backwards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.unit_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.Positive.coercive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.unit_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.LC.unit_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.height_bent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Intrinsic.short_iff_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Hits.length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Hits.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.Hits.inward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.exit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.exit_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.closed_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.measurable_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.measurable_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.Four.shooting4' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 312 modules, 1011 public theorems and lemmas. No placeholders or nonstandard axioms.
+34A1F14399550287BDACCA71600575C20D4C4A2F33058853419C90C345186974  BoundaryArea.lean
+CB212509FF02D9A2A54B792A35AEA4D5475AFE212C92A5F898D0EC83D0FC8EFD  BoundaryArea/Action.lean
+AFE78CE214F4301F361605CBE460D693C76F4230B784FDF896D9C381E27AFDCA  BoundaryArea/ActualPull.lean
+4BE2A6728F95488E23162A8C4CCE9E5C5DA393266B977A2E8BDBECA310840105  BoundaryArea/ActualVelocity.lean
+FB9153E4FF5279031EC89B6493A9C9A0583A356431470BA2286D0E0A3D24EA6F  BoundaryArea/AgreeRight.lean
+50CC2CFF6EEE0C7570633A50D8026252676AD1DE6B2A663E06312E6D5E85D132  BoundaryArea/AlignFrame.lean
+5E1EE92D41D19816A719704B7C8C64304144AEA9C3BE3EEAB157259733DCFF2D  BoundaryArea/Angle7.lean
+6E30C2951C7F6B68328A2A46685DEA44C7B151B9F878ECD88A886369A5BD430B  BoundaryArea/AngleLower.lean
+BEE591F3520F216D0FEFCAB8EA431C5E9ABB0CB6FC4EDE057B271A289E091FAD  BoundaryArea/Angular.lean
+8E907ABBF549CA8C4708F1C8ECD95D0E0587AF76924E47A61558D2BAD25EB334  BoundaryArea/AngularFields.lean
+42901F3CAC10A994DC66CD818425D1E2E54F5E10535440D471DFBD9C134F8F51  BoundaryArea/AngularLaunch.lean
+7F90D7B2652C684A88FFC9EA01E1676AE9240CCD116DE5E24E2D434604F69F90  BoundaryArea/AngularNormal.lean
+BB5DAC2C543582DC0CA224DA3192C25F97BDB9A625D5D61F1F7655C4015E22B5  BoundaryArea/AngularSpeed.lean
+61C9D0D0BC1FE208E11D344E6D432E92A4BA866B566F9235C988CA811FB079E1  BoundaryArea/Approximation.lean
+F4D213E0EFA1349999A80AC2A5366664F5CC09B3DDDA3E77ADF3A4B60B9DDFB5  BoundaryArea/Atlas.lean
+AE57FA705242CA308762A7854A3400A906B0907D8C05315D5E1E116101514F95  BoundaryArea/Balance.lean
+E570DE567318171254461DBEF7EFF6B9B22F01CCC925AF71C23A2959B4327616  BoundaryArea/BallEquality.lean
+4D52DE6FD1C16FD9DEE6378E750E41DB94381E84698E0FDF5881E24C9DCB7BC8  BoundaryArea/BallModel.lean
+ACEC10C28DA8FFFFEC3B5A3612EED91684F5E845581AA068E3747256143EEA96  BoundaryArea/Barrier.lean
+027C23C761B59B4E7D70CF03EF872083F8CAA82B4339CC35E32EFFC5EB5FA58A  BoundaryArea/Before.lean
+9D6704988378D27849024E3113A716DF46D36C67052A0ECE464BD03B8607BC2E  BoundaryArea/Bending.lean
+E9BC275A753BE0FD8D5745CF447604CDEC393354BCBE7E0167CE309D5C1102FC  BoundaryArea/BlockL0.lean
+9C47EA5C5B958F3F36A92887C14B3E91445F95B4A7F24CA4500D6623F6BD6298  BoundaryArea/BlockL1.lean
+F16F7A7CB28441EFD8F31C4F03EC6F306139BD3A041DAC808586E7378B2E89BE  BoundaryArea/BlockS0.lean
+5A2103F72F62B30D133452D857F747B6711610E5635F3FF3A31C4447BCB39CA0  BoundaryArea/BlockS1.lean
+A51569F8C16E9BBC589A05C8C40EC2FE204BA20ED5836119A42066E64C523E6D  BoundaryArea/BoundaryChange.lean
+044F10E05490116519615C3B2791D4C2E0B2CE2A58CD62732A0853163219AC98  BoundaryArea/BoundaryCover.lean
+A1C01497497A0B1B470D4F2D15126CA8853DD432CC0B6846EBD043A96318F2E3  BoundaryArea/BoundaryExit.lean
+7426D8A257647B5FD858FEFD69305AC8AFA0A672B47E47B49DD5DBA58068AF6D  BoundaryArea/BoundaryFlow.lean
+7153BCDC6706BB48BF693D044B47FCE2B68D3BFD443E05C32757ABB861E61141  BoundaryArea/BoundaryJacobi.lean
+7FD0F5462101AC13FDF4D518B9036CB97900EC01735376A18447508ECD54BF88  BoundaryArea/BoundaryLaunch.lean
+BB24913F43B744F4152C542C1B33B594F1893FBDFCF2E5650681E6B8280DBD73  BoundaryArea/BoundarySymmetry.lean
+EDE2DC0D970CDE32CC3329335C06EEFEFBAB0DAD043C11279F2A598E9148EAB9  BoundaryArea/BoundaryTensor.lean
+C988AB828E9D035EC6819BE95B84F99028EFB771453030000BAF16B4F8833F0E  BoundaryArea/BundleOrder.lean
+95FDB6743C2404DA3CC20AAFF05D4BF8663F26D73E7BA7AC24212792A858F881  BoundaryArea/BundleSmooth.lean
+96D1DBE232C57D2C46EFAD67B7763FD72F7871DA0CFC490B35F2E5F2A2842570  BoundaryArea/Cap.lean
+C4F5F4D220DAE3B7ED49275A32599ADABE0048C5E56A6D54E8A7C1D79EB3C56D  BoundaryArea/Capture.lean
+C7B66D9067C3FE0B5A8838214A269F8FECD6CE14554EDCDD04F528546CB37A54  BoundaryArea/Center.lean
+9A5343D1C2C9F7CDBD121FAA847D45E27DEAEFDB08D608895D5FA2FE0CF68158  BoundaryArea/CenteredDifferential.lean
+CA8ED6A5DC4F6B717A683411C1B26CBEC439C4A2045621FD8F1A9A49A9BE07EB  BoundaryArea/Cert.lean
+47819AC6DA73A736FA05F678CDF91BEAB879F7F58D9C5CE806E007CFFDE6F34B  BoundaryArea/ChangeOfArea.lean
+064769192AD316A7883CA1D872CF637FFB5AFCCBA32A59C9470FDF462F0ED9D9  BoundaryArea/ChartChange.lean
+73D4C24828AC9F67CBE6CE29A73416957E61E65D6C6FFAC9BD462FBCD23B8A8A  BoundaryArea/ChartCurvature.lean
+1FA4CFC8792B20ECC4240E4F7327B8546AE2D493760DC48B05DC361F93AB8E5C  BoundaryArea/ChartFrame.lean
+4692760544FBB44B14D1761FE1498B28838B57F63C3B1960A77E47F9910FEB74  BoundaryArea/ChartGeodesic.lean
+2604729F3B00A291BE1EAA39CBCA7DFD051CF17A4DECB6A074D92DACFFBBDE4C  BoundaryArea/ChartImage.lean
+FBCC20C7A6F7A00E2F2BF6B4592123C40EF6DFFB026F97B25FD31DEBE539B50A  BoundaryArea/ChartLipschitz.lean
+DD87F20690B733215EDFE0BFBE39796BAECF586F6F586FF4034803A8E065BD0F  BoundaryArea/ChartMetric.lean
+EB09F020CF20E57A0B000860C31306DFC0701BB953B079260A66BD4436FAAE6E  BoundaryArea/ChartNull.lean
+DBD875BFBBE5EEE779ADE5FD64A8BF4EE1EBE81A589FE9E93E023870F6586882  BoundaryArea/ChartPush.lean
+466B3073D67A321E1239982399697B1057FD94F376F1D11BFE42ACD2200CC2E4  BoundaryArea/ChartRatio.lean
+1527D06BD2EEDFF0DAB8E36E9DE2E549F6D4036F2FF22BEF1CC59F5B5BBCF86E  BoundaryArea/ChartRegular.lean
+62981D23BA7D74637A2F3565C1873079BF76E7B851CFF77423F9D5358BFA9E6E  BoundaryArea/ChartTravel.lean
+7174B929D29929C1FAF5988321797A7734876E3092B3B4C1F8F73C264735FD40  BoundaryArea/Collar.lean
+1194C44BF17ADEB17487E237CFEA16718851B47230D12C8B76CEA59DD527EE7A  BoundaryArea/Column.lean
+6821B440143FB5881458D92E45762E1D7B1A49584C9D34C4BC25CBE099ED425F  BoundaryArea/Columns.lean
+E8FF3C71284B8A71730F689C537F7B5E052317EA1D0E113A00F20F0611275D2E  BoundaryArea/ColumnsFlat.lean
+B6AC77038E17A628DFF1EDB2D4919BFC7BC18015120852510F3A79C6610CF1DC  BoundaryArea/Compare.lean
+804D3D9CA7E6EEA3755E4FC6C823A79D5259B2B8886A6F3F998A65E4FD79E2CA  BoundaryArea/Completion.lean
+2B1DB4E3362470938342B4E1C2D6ACAEDA303894BC2D4730BD6B87732DDCE80A  BoundaryArea/Components.lean
+EAD20B93C6B7EE5454FC7073D138B4A6ECB2ED8D71DEFF414025181B66FF9557  BoundaryArea/ConnectionFour.lean
+47F417DEED73549D06E4C24DC6AAC3CCCD9D13318FAD4F57F650A4FE96A2971C  BoundaryArea/ConnectionLaws.lean
+9B7A1C17B3994CC91C7665F900422B40A6DEF5E486EB045E71C3EC5A9B899831  BoundaryArea/Contact.lean
+85FB1C6E3709FE4CF88FADDC14D633CFB339638F2ECD4420EF1922DE28FAE60F  BoundaryArea/Continuation.lean
+239F63A9ADFF4041B91044F8C716CA0D2E6B6E65618AF789803AAA3C4851BFE2  BoundaryArea/CoordinateFlux.lean
+6229C10CE03C6953D7B26DDFBB6471A6BF255BA188C1D4267D7134240BD625E8  BoundaryArea/CovariantField.lean
+3EC035AADCDF856971F52CE87F1F712C48A776F77F54B9167015FE3B0481DB4D  BoundaryArea/CovariantPath.lean
+05415CC8307EB0696D08C3C0E16E604E7DC2E8D1340D3A10A4CEDC226F5E8685  BoundaryArea/CoveredUpper.lean
+899A363D07A5E99442E93DAA6EAD67A22318A076D9869C2FABE18F1831B946F7  BoundaryArea/CurvatureForm.lean
+D294F43E7104CC64B15EB40DB28043AE0846609BB00675500D2308EBB8AB6A8C  BoundaryArea/Cut.lean
+100C952BE57F7D2E59F48BE8B9AB06B49D28D3CC0E1C77D6219F8B492F721D6A  BoundaryArea/CutCorner.lean
+9206DC2369D05CFB2CF287A60E4BCED05FDB98297DCFB87EF4C144CAFA42F647  BoundaryArea/Cutoff.lean
+293E3243CA771E7B1C151C5A21CE41942C53364D4C4DC09C6ACED72C64FAB038  BoundaryArea/DenseAngle.lean
+083BB345455E994E8D0E7E9B3AD2638BACF613D653D45DD0965ABA3AD1B3EED8  BoundaryArea/Density.lean
+B1693B1A8DE2F496FB7271D526A44909E12C3FFA32C3C232CE96C981A3B403E2  BoundaryArea/DensityDerivative.lean
+3494E449C06237B1FD4DD7321B85D587229DCCA1AE591264EE44D5519FC2D12F  BoundaryArea/DirectArea.lean
+B5B53CCDCBF36321F153272BD666B4027570A7B1D10F9E20BC57C30B48A7CB2B  BoundaryArea/DirectedData.lean
+78CA4D9D792235664FD97CBA3161D7027B48F14DA0C961631E137E7AD4875229  BoundaryArea/DirectedLaunch.lean
+A820724061BCC23D3AB63A02576027DF259021E77965EE637EB83624BFF31EE1  BoundaryArea/DirectionJet.lean
+0475C9339A6860EFAA399905A88116DCB0E4913A650520EA0078D8829ED551B1  BoundaryArea/DirectPole.lean
+6E5A7A78C1BECEDE3FE1FAA86BCAD11C7F010E7064C06B26D67338F987D6A947  BoundaryArea/DiskBall.lean
+FF23DEE10419911AD14D6367A58859E891D0D7115AAC80CA1A1691B898A4637C  BoundaryArea/DiskCost.lean
+0D7D300E37B5287EF2FCDC0A8653774505EE53DAD25F742E8EAF123AD86295DD  BoundaryArea/DiskCover.lean
+342FC5583A5F32C758EC52F5358B54E4FB4DF094EA0D42F2691F617A720D9AC1  BoundaryArea/DiskFlow.lean
+8359540C29FF7B64CA610903D616622CF66A172D2BB513C76489D5D194F726CF  BoundaryArea/DiskLower.lean
+5FD5E836C5AC989AFC5000577F8066196CF0E8BBB17CF1EDEC8FF7B0AD3ACC0F  BoundaryArea/DiskMap.lean
+C49B3E4681E6C4DA80F00091498F2C5670B0872BFCD9AE028C37820BA703F1CE  BoundaryArea/DiskMin.lean
+4BF2C467EAC60A6A5E7ACAC1B834083C0F3AAD33D64B136FEBB8959A4B4FCCFC  BoundaryArea/DiskPolar.lean
+6A124B093847D279C5118B07A018025FD3B76D40A0568B6D42ED6655E8BD8669  BoundaryArea/DiskStay.lean
+1805AC34BD6DFB25D4F57F746FDB042A1A2295CDB16670D0F3D7909C73DEF28B  BoundaryArea/DistanceSupport.lean
+DABA19C5B039ABE59E46A5EF97AC7007218AA60EB38C38466B6090B10DFCA3B0  BoundaryArea/Domain.lean
+A2C1B06FE4BE455032B4EE2A13234EF4973F3C644F747BFC214359767142619B  BoundaryArea/Double.lean
+0CEBADCE412E4C329B4F5164190C7A53968A6B1EE9E3B328AF5577266137660C  BoundaryArea/Eight.lean
+42DD002737F39F0A6D84D0B46B1C303610F7D77CA481E20DE86918FEC90D2D7D  BoundaryArea/EightArea.lean
+C8CC40E9127279C3A7A40B2A6480F7467EE45342FC1948DB06E6679EA394C0ED  BoundaryArea/Energy.lean
+CDEB2F8CFFDADC0F695407F16FA422D4F06EB1177D5922C6C028863B90E45DEA  BoundaryArea/EvenPair.lean
+DBF42BF0098F20CF6679C6E618716DE87224115B0FC136D227E74A9FDE1AD18A  BoundaryArea/Exit.lean
+CB6C1334921B27233CC45F6AF1816DE2680AF54BE349661105758864168D02C7  BoundaryArea/ExitAtlas.lean
+1950ED84565085DF0A9C39F9B2B0254D2AD6E04C6C96C230637BB84DDC4D37C7  BoundaryArea/Exponential.lean
+D34CDAE32242C622A46454275DA84088934D5080D798525ACED6AC700CB7A023  BoundaryArea/ExpPolar.lean
+457907B44F1B54D424A21083FF64BB2368EE11F13DE2589DDFD4D0C34A198D43  BoundaryArea/ExpRays.lean
+801A084BD592CD113DF3DCFB71908A3CA0FD0A992E037275ACF611EE604803EC  BoundaryArea/ExpSlice.lean
+757E170A65C38AA68357738E432040D2B198CB0A3EBDA90DB47EBBA3267E0808  BoundaryArea/ExtendVector.lean
+92385C439F73EAC97223BB32E5D0161D6A7591375DEC5172AAD7F6305004272A  BoundaryArea/Factor.lean
+89A78BA97337D1CF518858B79559718110AD85701783C59B1C0A1DB212E3C583  BoundaryArea/Fan.lean
+785F9352F2217F8E0CBC205982C289A880D37B3E11FC1AEEA12464C3F134CA2A  BoundaryArea/Fatou.lean
+E064AFF55FFEC761C2A35EA9867CAB2D6C9DD384EBC6BA42EF28C4DD0157003D  BoundaryArea/FieldChart.lean
+A572BD403C5E2FDDD6F381A74E22CB898781FDA8F9B0924A9EB035DACE3FDD57  BoundaryArea/FieldSequence.lean
+C10113A3E54C361FC9484DE858872A5F958DB573A7A456F5567924DC777BB3B3  BoundaryArea/FlowFrame.lean
+14F2B22B450A0C29ADEC3793AF3FC4FB49C3950D2B7D3EFB2D7376C8D4EE29A1  BoundaryArea/Forms.lean
+4489DBC9A0A72A260F38A875E833A54903627F84BDA91E97EDB006CE0793B311  BoundaryArea/Four.lean
+61560A2332D133F140EEA00178A47A82786686256EA36F8ACB319FA91A194B97  BoundaryArea/FromCharts.lean
+E943F1A39751EBC6AE007A5D13F19C6989BF4CFA5FA7308B1A5D2D92F3023AAE  BoundaryArea/GaugePath.lean
+2C8E302B1912AEAFFE8C8C64FD7D34C954122CA1658ED92D3F256234EFBFAAEE  BoundaryArea/GaussRadial.lean
+87A7690DDC71B0B621DF703E8A20DCE63496DB3ECBD98F3EA4C00927264703AD  BoundaryArea/GeoDependence.lean
+67E7AAD084E68D8F9A0D0EA02A5A727013BE0BAD90D2758582706A5BCFBDCC90  BoundaryArea/GeometricData.lean
+379407E7C2A6105E4DF3FEF7511C84773FDE1B2F478AA895C04C315158837FF1  BoundaryArea/GeoSpray.lean
+DB1E934B5CA276E6E7F1D0EC530F0BF19BB881FC039AE4F327B301FDF75DC158  BoundaryArea/Germ.lean
+9F08E8D3D2012B6BD0B61581A7114628759E69CA016AF6D54972F2D87AC0305E  BoundaryArea/GlobalFlow.lean
+BF5F1A28120FDD60313F513BAEE80E68831C086C03307B4C65B30701E66FF4DA  BoundaryArea/GlobalFour.lean
+62FFAB800C4C2CACABB2EE29DA70704D7BF59A1CE0A9B2954F7B1192F6FADC7D  BoundaryArea/GluedLimit.lean
+92236068328E2AAEEB2BE85A531C312F3B1482B23B626B1F92F754B59BDBC348  BoundaryArea/Gradient.lean
+18F9F3DB5F99C032B4232134D5B216EEDF2A18B6FF61525A1443EC39C4345C11  BoundaryArea/Growth.lean
+436BDD11FB8ED7E9ACB330E2FCBA8F20C9B0B0D5C2A0450B43579B7CC3777DEE  BoundaryArea/HalfArea.lean
+DFAD8C82573EC8533A943861705D3473C58F492A1AB25538D15CFE5F59AED1FF  BoundaryArea/HalfSpray.lean
+BEE8D55B33311116E7633C8FD6239B83AB4C10BFD7A24F258FAB445DD622676B  BoundaryArea/HeightLevel.lean
+6A122D88BC8B4C4BC10A8787DFCD296B79FAFB4541FF6D75574E2EC75D76CD02  BoundaryArea/HeightNormal.lean
+A6841F5C07E85699ECE98ECEB9DF56387547F62BCB26F57CC27118D397D8C4A1  BoundaryArea/HeightShape.lean
+4F79344099F3368FB75EA619BF23938D290FC6F28097B02EBA3452FBB70531A7  BoundaryArea/Hemisphere.lean
+75D9817FE99C6660D02C11AFDFE6D590089D0E752F5C3FD76F3B8584E51E1F9B  BoundaryArea/Hessian.lean
+E43453A4C24F5A06AFE232C449690ADE5E8D29B8C2EB063CB9D2E27602292A18  BoundaryArea/IdL0.lean
+D7B5719CA1DCBEAEAA6D82A4670BCAE49E6CE0BAA74F91CE26EE18A4FDC9440C  BoundaryArea/IdL1.lean
+791EE513250B4D8390E0525F6348088C9626467E29A0237B8B1827473ADEF9BF  BoundaryArea/IdS0.lean
+DE0B4D009F58826E506C647912F8E02D090F082D6C73DFC29B77B3DD5839173E  BoundaryArea/IdS1.lean
+FFDE6A1FE1E46EA445CF73AA672015F8CF3716B95ABCBE7516053F48C12FBEA8  BoundaryArea/Index.lean
+0BDBFEFCFF1743E10FB8A7EA7CD51FFDD73336E0113FBC367A9EA8C6A5B5E589  BoundaryArea/IndexSum.lean
+CC3BE02BC15D14CFB4EEF9CBAB7CE8D7F8A3EE5EEC29ADE66F0A89CD871C801A  BoundaryArea/Infinitesimal.lean
+85C2D6817130F5970636B0F9B807B444C9C6026408C9F0299154B945548754C5  BoundaryArea/Injectivity.lean
+ECEC4A7715F9420712662FFCE8BDE6F278ED778BFD1CE22620DCF503A0409B3A  BoundaryArea/Interior.lean
+35CF859A765929DCE1861974819DB21EDE99243FDC131F6EFCA3DD02637CE2CF  BoundaryArea/InteriorChart.lean
+F0A8375FEFC21BD587D2FD293DDC2A776A79D1EB43FF9A7984D54A4B46A75F6D  BoundaryArea/InteriorDisk.lean
+F1F328A215E65F59EAF39A1A3A7C79AD8A469F9FD81848D4CAACF51EBA57E453  BoundaryArea/InteriorRadial.lean
+EE02825E0ABD4847ED8BDEDBD4A842C07649066765D63FC3CA0E854F1B0D1D86  BoundaryArea/InverseWeight.lean
+E6399951E6E839127B73B729C12C99D999C94EE79F7514E3235B7C38AA3B98B9  BoundaryArea/Inward.lean
+4D43F25E6EA13F45234746FE8F6635405AE481214FD32FE3043AE32F9D882C69  BoundaryArea/InwardColumns.lean
+D34B547735A93D3C0D9644C8939E6646477C60ED3CA0B67AEB9715F5C3F90722  BoundaryArea/InwardCurvature.lean
+25D82799A315D8D34186E5817426FAC095574689BE9B96E841EA054C94E94624  BoundaryArea/InwardLength.lean
+3817ADF6CCAE6320994AA6F9940C9C78AD0EE2EB6B66280BBB5894EE57343A54  BoundaryArea/InwardSection.lean
+A5622F02CD47A76C72EE9DEA06DFA3E4C4620E378B253F5C24EEEEE32ECD0279  BoundaryArea/Jacobi.lean
+894EF82BE017623C8018DCF23AD0143DDAD88BC467A8EA98AA55ED1B59D1AE1B  BoundaryArea/JetExtend.lean
+B3BA4D22BA4F7581F571F432E454410CF07F91D3B2C871DE8801764AACC04389  BoundaryArea/JetLimit.lean
+4331CF57655A375E9C2567B9746F1DDE6176A97BB350240DA6ABA35F5C128858  BoundaryArea/JointOrbit.lean
+1E0A2DD85BB199799FC4D151EB087841B1EB494BDBAE42AFDE18666BF6DA6376  BoundaryArea/JointSmooth.lean
+E8625BBEE88A7BBB187A60E4C2C8F9159CD7CEA7975E8DAEE8CFE76F240F5457  BoundaryArea/Koszul.lean
+26832C8AECED0E5FC4CFF97A0639DA714AF420D9D52BC9EF232E38519EF54C9D  BoundaryArea/LastSegment.lean
+B4BA5D3CC6F70E4386546BA30C206D5D6D635AC8E39A8C74F2B8A07E7F985C5B  BoundaryArea/Latitude.lean
+1ECC0B6DD27D0EB3EB38A8CFCC94F2585971EAC6EACFA03DDFB65297538A8B2C  BoundaryArea/LaunchColumn.lean
+35F3EEE7A63A4998B3F16DED99DFAC063686BF0AF3377FADC622C7CBB687D71B  BoundaryArea/LaunchEquation.lean
+88BD42DF94A7B6DB2ECAEC950CAADE3FE0E830098611545FEB6747EA6D42B645  BoundaryArea/LaunchMatrix.lean
+2D8F03920E05E048A143800742DB982EB25D4C2EC7C6F36F843B3F54C57B0B87  BoundaryArea/LaunchRegular.lean
+E710CA00D487F09C355A1683C3833778DD982698281514AC93F20E5CCD0F3531  BoundaryArea/Law.lean
+0DEF80E978FCA348F6E14CDF24DE3CC7EA8FC5352C363DA9B0FEDE704FD3BF65  BoundaryArea/LinearIVP.lean
+9F90AFE0A2CB2B80D3E7EAC7218E7B9ABF2BE9C3535F0666238815E79793C4EA  BoundaryArea/LocalBounds.lean
+5D5BA772C2A886F1D208DF10BE1A1159D5763B9008E62C04A1D1FB2C1BE5F5AC  BoundaryArea/LocalCompare.lean
+83A7F5D34B39DE3D153F941D2217D8A2F8DC5172020351950E5F3DEC58DAE8EA  BoundaryArea/LocalFields.lean
+D5B4606E7012D477E30EC3E9854AEAF8A1844FB058768865778C3EF90A95DB5B  BoundaryArea/LocalInverse.lean
+B1A479564C50D142344D0AED0A33BE1062FACD0D2C0FE390BEBE11FB8A777C3B  BoundaryArea/LocalMetric.lean
+9B19D2F8C166E7F2CDAAAC12E6CD33D62AAB6079980CEBAE8F4FC48183FB0E9E  BoundaryArea/LocalPolar.lean
+A496D27C18AE9BAD93C1DC520F652ED1E361944DE2BE4A2C376079F1B9483575  BoundaryArea/LocalSmoothing.lean
+0974A84D7A08C2A9FEAB53289A7BE0372B01D12AFF6AF75BD0C869D26A6BEAFF  BoundaryArea/LocalVariation.lean
+E89322655B460F4D268BB12F957AC380704E252FCCE3F81EEBE18F7066FC72F1  BoundaryArea/LogGradient.lean
+76DBDF3F0D6FD6688E57E1D037D32E108536E526DAFB4101D049A05925058F33  BoundaryArea/LogLinear.lean
+4AFE1550C254C0C7D76BC4BCBF67B2B361EC125CB0DB84BC3E3C52C23942DAB1  BoundaryArea/LogSegment.lean
+798B7E8D306058CE5912D04290FF3D06158C322BD64B8592A2B351180E8FC31D  BoundaryArea/Main.lean
+5C79F2D5ACEF1F90598F2C76F318EEEF194EB7468CD700585F6DB127917D2CA8  BoundaryArea/ManifoldGeodesic.lean
+8C76064DA42726D4B54E257871BAC039FD2797C5E25340A2AE6D39AA48CFA4C3  BoundaryArea/ManifoldVelocity.lean
+40EC5F30FB3ED858541B59274AF664631EF4A334BA3A6411D4499EC70F2D6B88  BoundaryArea/Matrices.lean
+D915C1B147800C1DCB9050CD1F8B1B53D8D3FBD932B7B3329C2B6CC60221A862  BoundaryArea/MatrixGerm.lean
+58D43FF6DDD01B1425F7C97669D839F94059A6829E3E13A4318526ED2A0D5535  BoundaryArea/Mean.lean
+14EED7BD70FE4EC79ABE4881DA4498542DE7AB3BC2C08E0263781EB276367814  BoundaryArea/MeasurableExit.lean
+CE5AE0379B07B6AF6D7E0717E51051D73DA64BE09249A06FB0055CE18FF46771  BoundaryArea/MetricArea.lean
+3DDE7BEF3EF60B641B6EA1EC491710634F28C0B9ACB52B04112F1FB76EA45BE5  BoundaryArea/MetricChange.lean
+9FFF3F3CB7C49C40C11F2A2DBC1BE2B4EB2BEEF57590CA685DEA9D257E66009A  BoundaryArea/MetricExtension.lean
+AE6A2627F66E31D056F02A64C919A9A93CBB465906782594338558D3391C1B63  BoundaryArea/MetricField.lean
+BAF960AEFDE8EB8AD9773F8106C22840BFAD070A922F08EA2C564D9AAC821154  BoundaryArea/MetricInterior.lean
+B8F5A596315E1889C303F00F944EF034E7D6EEF42A76823E215E70A1907952F3  BoundaryArea/MetricOperator.lean
+D7CE72F577E6D80648043BE24B5820A9A8C24D8525BBE72C266396C007D95197  BoundaryArea/MetricRuleOn.lean
+36F596C916AAA6533E448F5DF0EBBAF59D06D53A2DB6FFB1F3CB0D21F9686FC4  BoundaryArea/MetricSplit.lean
+2C1FB5FF35E49D2256E9BE1EA38259550AF673FDA6F2A63F3C9FC993D4BA83B0  BoundaryArea/MetricTangent.lean
+402F51DA5F384958EE257BABC3930AB64F4557AE45D8F446D81E23FDB0F2A823  BoundaryArea/MetricTests.lean
+4441BE7FA569B3A1549F4DCA775E90CF7032BC94815ED2FFB87F469B9403D0A9  BoundaryArea/MetricVolume.lean
+C612714EDC412520C90857E34713EFF204F399E97C8E9C4ADD713D0FBB254F44  BoundaryArea/Midpoint.lean
+1F006189FBB01E0892890B8E7B2AE0331BB81B85FAD730E45795F35D5A3C5A65  BoundaryArea/ModelRays.lean
+D2CD001A54C652202D262989636E3C0334ABE1F4E9F4EE11DDE79514DAB9833F  BoundaryArea/Mollifier.lean
+A8D2917F5CABDB2F5B43DD225499BE2239E9F024D319DE52B42DFE0E9C616710  BoundaryArea/MovingLower.lean
+DA9D9C51CDC5E281DAC8D81F8A7A068536E0D34EE01BF7031D87232F609B8871  BoundaryArea/NoConjugate.lean
+89CAC17DD5918BCC12814E2F147EE589B81E0FF71C12F087F0C36BAD28055CC8  BoundaryArea/NoExtension.lean
+6745F646744CA8423EB2CA4FF1DF2995006F12AA33EEFF5B8930EE91DC3A57FE  BoundaryArea/NormalColumn.lean
+40EC28900C7DE67CC155FCC004F0365137603040835CD4D8120EC89DF790F9CD  BoundaryArea/NormalCoordinates.lean
+6DF2229CF61A406FE28BA42F8C3A05DD30C2439217B905019F82641CCEDD2F19  BoundaryArea/NormalData.lean
+730555EF2A6794BF30AC103F28FB721B99A8FCDED0C9193925D0454960CF5223  BoundaryArea/NormalDisk.lean
+8CD08C987C5B41D316D5BBE8E73350CF7946AA009BED351A4259D54499B23768  BoundaryArea/NormalGauss.lean
+11AB56C4B28A378E8208CBC6C039B444A7D4AA422AD1DCB08C36B05527D7CD4A  BoundaryArea/NormEight.lean
+4A5855577494114406F6D5F2C56EAB9070FE773DC63433AA20298B87DB35717F  BoundaryArea/NormOdd.lean
+B2EF15B73C012C8196DD321AFBF3E2492E6E16A54961766FD8F8606AF9430B2F  BoundaryArea/NullIndex.lean
+57DDA12414BE8D90C5B53FEE4DB54900F43F9132B5008D36E6FA337F93396C4E  BoundaryArea/Odd.lean
+4DB6F3E859BF70FA99CD5373857EFC90BBE48095AD0484343B4A45B35A988044  BoundaryArea/OddArea.lean
+ACC7E4E0F869B13654335ABC3EE4D4038B90170EDADE1EBDC62435168E186E5E  BoundaryArea/OnePointBound.lean
+08BD9145B7DCDB0EA24FBE7F96CC05721AFE8A478F55AE5AE07ACC83C027F54B  BoundaryArea/OnePole.lean
+1ED975A8F9841031CC72AACE81ED75ADA459703AB20502B4FCEAA11B547BBD1F  BoundaryArea/Opposite.lean
+292D635BFD2B6A622C0E1D0A34D48B68D37655E69E7DE74EEB0B07E79EE0683E  BoundaryArea/OrbitEquation.lean
+E2FFCC08A53D5F4A0864A4E69E2643A2AB84566C0EFF9EC7B89B8E914819AD24  BoundaryArea/Overlap.lean
+768BE6D15D28BF414889E63750BAE7067199678FD13E6F6F34EF8B510FB48DD9  BoundaryArea/Pairs.lean
+47EC9DFC34E6C5445DA9943618500EAC2618943C35CDE2E96ED82142F943DDBA  BoundaryArea/ParallelFrame.lean
+F53BB59CCD48D4A30A960FB75679130C768D7CD5B6E5D69FE70E4868B2DABE42  BoundaryArea/ParamEnergy.lean
+63663920DF132FEE30BDF59FA294378BE9A9CEC382B19F06A287E8EFB76858A2  BoundaryArea/Parametric.lean
+6F936FBE6BB9722A0E1E5597440BFDB139A1CDADEA206C74EFC317A734D862A7  BoundaryArea/Parametrization.lean
+5986B23FBE58BF33325D55BF09C76E8F0131C0C32325F74341D0C0AC916E32CE  BoundaryArea/ParamJacobi.lean
+3F3088EB4C4B9B82D7398D5382D18773FDF735B4B411814481529D704AF514CB  BoundaryArea/PathIntegral.lean
+CC0024F98CA15F62122D419BE19ED764EBC9DABC95B50C2CC672FB7948942DDF  BoundaryArea/PathLinear.lean
+3F99A0DE6CA1881BF0857D5B207796C959609EA5951EDC0219DBE2A355655A30  BoundaryArea/PathSmooth.lean
+47EBA17FE4FFF938F4B4C20CCAA19DB79DCA09590BA55C485E93F2201014E130  BoundaryArea/PathUniform.lean
+3A57D2C9120B9D0D02921C0F3D1F40297196019866D1652AC53161B5341C8664  BoundaryArea/Phase.lean
+EFE66FEB19E6228E84BEE541449C545E4F6578171405E5B8CCCCE37BEB39A2BE  BoundaryArea/PicardLocal.lean
+29D53B2FF0C0EAC4853D3151D1274A416E6FF7F4F8FEDB7591C6E3DAA1BC2995  BoundaryArea/PointwiseArea.lean
+6A4E54F386AB68103F68A3910941BAACDA23A7033C51CDA1E15B761BDDD10095  BoundaryArea/Polar.lean
+7210BAC567D3B44668C0D01972A4DE79F18E1367C8D02549D705FD4A92E11364  BoundaryArea/PolarEnd.lean
+322603090D357E11487AF80B71E973D85742B36D993E20126EDE7857AE58B9F6  BoundaryArea/PolarEquality.lean
+9F1EC4D89DDCF664323698FE50FFBCE08AB57DA951571508A43A3F7C6B47DE67  BoundaryArea/PolarFrame.lean
+43E094A5798B76B236C85D56EE7B57ECE5F10159502129BC4B09EE5A2B46D5DE  BoundaryArea/PolarJacobi.lean
+C908C6EF350F46457DDB9D016272DFCEE473F45028C2E5D52DB6CE0319DD2AA0  BoundaryArea/PoleAxis.lean
+D7FA916C821BE2E5984A0673801E6C1521F31A01CBC53B6167709BA149B72596  BoundaryArea/PoleTrajectory.lean
+965EC767CF75117EACBA5FCE224ADE96EBAE91BA23899D2FC4AA9AB2BBADFE34  BoundaryArea/Poly8.lean
+6EE5E81A93DCB30A543A9B85863833B7AA56EF0DFEDC19A1D8306ED9A5FC86E2  BoundaryArea/Profile.lean
+1103643C21FACF90F7B915D91DD1E1EE1E3DFDF6336025952380A20951C4D234  BoundaryArea/PullChart.lean
+1B26C43B7A19BF108AB13C89496ED712E45F24A0BE13CE597BF47340AD6166BC  BoundaryArea/PullConnection.lean
+587A9C92F063F3854EABF2BBAE718F528FC1268D641BC3402F2052BE7D2699D8  BoundaryArea/PullCurvature.lean
+EA3015453F3A5EAE62CEC1442F302C5F587EEEA102C402B4539799136FE744DD  BoundaryArea/PullPolar.lean
+A6E8A5D66C1996321FE8C54C746EC87290B1C6793D3568785C0FEB87A938DA21  BoundaryArea/PushColumn.lean
+36B77708A93428A16E852E96061353AE2A4A8F74999EB2C0BB8FA41EA7B7C342  BoundaryArea/PushVariation.lean
+7CC02F05176FE9DE42E7C2396848D7D57A626BD821CF93724D7244729A9FBFD2  BoundaryArea/RadialChain.lean
+B9904BCA3AF2C38AA76961E90D311680E57BBB13036E2FCABB502084A934A02D  BoundaryArea/RaysNear.lean
+5077F0026F32CFCEA9171BEA46EF6176210BA51E98B023B765BFA2839214279E  BoundaryArea/Recenter.lean
+CC20D1827AE5BC69919F1DA3C77CC80D4984B348A8533CD1574B53BC9F9E032B  BoundaryArea/Reciprocal.lean
+E7078B866B1705C3A9E7CBC070FC59D2994E0BE4A10A2FE60F2FC389063A7E2D  BoundaryArea/Reduce8.lean
+FE0C56AD3AED107766FCB0D9EE082DC936130557928EB0A410F8864AFB2E0898  BoundaryArea/Region.lean
+6A74DAE248F755CD4D34C242E8CB1EAE83FDE97DFFC589A23F8C240B69721C42  BoundaryArea/Regular.lean
+126B0328EA194EE6E44114B7D5F4040F075C414962F9DE6BFC53950E93620378  BoundaryArea/Reilly.lean
+91056B299207690D063A282FAA5F05B9AB83C7CD550F4FC50D3318CDB8B6FD1A  BoundaryArea/RelativeMetric.lean
+E47E8D21888F893023DC94B53C1EBFBD8A2CCB76D2BDFE0030417115C1DDFA33  BoundaryArea/Ricci.lean
+47FA63FFC48F4C6073DC96AE4C20ABADAD9479D16289D7B8509BB790DC39FB41  BoundaryArea/RiemannTensor.lean
+C7F27648877656AB67EE2999133A580EF2415C6AEE0FEA038F18CC4D90F8DBB7  BoundaryArea/Rigidity.lean
+CEDDDA74E1B8773DB6A9B193395BB67AD4C7A428D7B9142441A63BAECCF60298  BoundaryArea/Scale.lean
+D007100747CA5ED7E3558A63FEC1BCACB3EFAFAB36F3088DC8F9F96BDC6E93BB  BoundaryArea/Scaled.lean
+0385BCDF7971F04F35673B4F082691A8DCF06702409D0138930AAD6889EC764B  BoundaryArea/ScaledImplicit.lean
+8CB4839751802DDB7527C4275CBA5076F3BA2C30855714CB805A5DD16C3A106B  BoundaryArea/Scan.lean
+64A60C69786DB1DDB46D281707172585A66B9024CC3FB3F7BD631F8DF64B4E11  BoundaryArea/SecondDifference.lean
+230C650DA42EEE6B2ABC7E159C98035ECF4951AF70BFAAAF0C1C6C4575C276D9  BoundaryArea/SecondVariation.lean
+1FD1F6A06C2BEDD8273EFFC03011D2B9CAD2B5210ED131943903C6AB9919A5DE  BoundaryArea/SegmentGeodesic.lean
+68F229C1521833C77F2C8FA92A890F98CAE023A3B1093987F5573A64AF116978  BoundaryArea/Segments.lean
+3C4677C6AFE13A437B8955713F3B8BE8D4FE711538A67D90FDEA7DF4CCDBC997  BoundaryArea/SegmentUnique.lean
+D61ADECF466774C424F681E2258B6E163A64C5D9C2E75D815EA5334E0051A62E  BoundaryArea/Semiconcave.lean
+C028A7D52B5BDACF51847333742B41133A96C58DEE1E2AB4590B4363094F9E9B  BoundaryArea/SevenJ.lean
+02776D2F05DDD5B2A983DBC84706975830C6718DDB1D3F20685A163E14C9C28C  BoundaryArea/Shape.lean
+35084BB78DDDCA83CDE475A40273AAC5CF7D4BBC4886012FB789B4D4CBE1D63F  BoundaryArea/Shooting.lean
+AF6851A57A1BEF84AD004E3A973451F5B25B1F0C4804340765262B87C322009F  BoundaryArea/ShortChord.lean
+0365B6E82243A84E66305C97535D19E6A572AE124089EED22E908F47347D328B  BoundaryArea/Shortest.lean
+986D86CA17A151350277DC3B6A6DC7E3B35AD5226EF77D57466013F8AAFCD86B  BoundaryArea/Shot.lean
+52C94BAB2AD13E4B36E0271C4EA68C6E53DAE3F997F0B5DB7233FAC45270C2E0  BoundaryArea/Single.lean
+EF9D5CC6CC8EDA89C79F9CF8FA5FBB32B62D2A97C41A4271F3ACB10A2CE94AA4  BoundaryArea/SingleTrace.lean
+FE5F9E5E8506176B10C4AB4B3E6C7A25D2F7C3B2262FFA1C3483D1AB907812E9  BoundaryArea/Slices.lean
+A3B887725FE8C7D7CB5C52546F0B6A4875049282119BAA2906B009AD2D1D7F1F  BoundaryArea/SmallRadii.lean
+B9E5604D4584E742A6413F38526D9A63775CD993DD2EC5BC0F78971C2F49B4A3  BoundaryArea/SmoothOrbit.lean
+DB01D8A9F88BB38602D05993774267711FD15813BC9BE588E2DC96963BB5AF53  BoundaryArea/SoftNorm.lean
+CCCE227B767B6745BF4B49823F4BA8BDDA549AAAD83373222BAC19E022CE9AF2  BoundaryArea/SphereMeasure.lean
+692E8DB9F37D20550DA829469EF0DC811220A1DDD7F6D92D69D6B2F5FB542923  BoundaryArea/SprayOrder.lean
+0BE623426D0B437FE496CCDC01D407CC14F9D5B061282205A3B2307089E4FE33  BoundaryArea/StandardFour.lean
+B6FFA8396C169CC3B5D650BF2BAA6B2876D6234FA6E7CC9E8AFAA4344E655057  BoundaryArea/StartRay.lean
+73FF369E22A736D0DC088D02A7B756E1FAA2763DEA527EDE04B4B6579CACA1F7  BoundaryArea/StrictStart.lean
+A0E113B14D3AD60203EB166A23759538D6668E707D2191C72211C1D4F385CE22  BoundaryArea/StrictVolume.lean
+37C37CB419AF823420C451C576D14F3547D56491A3450DD4FE800DD55744B62E  BoundaryArea/Support.lean
+C94FCA96A606506B61DD259C2CAF25F9D5CC5310FA46DBBF6786DF515F93193D  BoundaryArea/Surface.lean
+087776412C5E7E4D648E989CCD8CDCA98D64DA430986A42748D9DD882CA54530  BoundaryArea/Table.lean
+4D994201B0376BAEC849E2C18E72C440C5B5D9113FBC7A3AF986169CBBA2AB8D  BoundaryArea/Tail.lean
+C2A1576E133F84873BE946AF6078446BEB39431C994AA6584200B7A9FC4E6A2C  BoundaryArea/TangentMetric.lean
+AB221A521FE5B09C12E031A15D638322712C8601AC1CF8C6DBD094CBAA452E69  BoundaryArea/Taylor.lean
+191F60826613CF7653C77E6071BF5AF441FE4E4C6172033D03F62D2612AA0AAA  BoundaryArea/TensorSymmetry.lean
+5CACF0EAE82725083B1307D8C4CB437C9F9855FC9DC0065A9E6A6D26C6ECC379  BoundaryArea/TiltRay.lean
+5EB7BC8DDDA9E60A20EB0D997D18156FD32CF54FA26D0C05E51A1387E20F3FDF  BoundaryArea/TimeScaling.lean
+7A08FBF6CD24B346F578772826B4C2575B27A70A3B4A3F4A8FE1CB68788C3610  BoundaryArea/Torsion.lean
+11246EF339F6444FE9448C60AEE337CFDD7EEDDDEC4F7D1676B737ACED2CA06B  BoundaryArea/TraceBound.lean
+68578041DEE4B3499C86E2CD97DB4F6E3830676EB40056C9DFC0BBC9F53F0A55  BoundaryArea/Trajectories.lean
+402CE56DD0479CB1C287D9633ABDBEF2C7E64D121CAB565516B92B8C7FD29F46  BoundaryArea/Translation.lean
+80E30FCB0A107CFEC84328AAA9F1434F5979D2A81F797B85EDF04E20B564FB7B  BoundaryArea/TransverseExpand.lean
+8B22C0DE2DDF2BC953DE4199D9634ED9A538619C1758EA3C5538BBE06625154D  BoundaryArea/UniformImplicit.lean
+D749B695E9B5337E95893FBC0F9A44E9D1825F0505C074DE250A9782540277BB  BoundaryArea/UniformSupport.lean
+09F70B6D8D3281B1804B7A4772A18AA0FDC9E4FAFCF29CD0556056BE2A9FC0A6  BoundaryArea/UniqueConnection.lean
+A46D2EE8E0EBE4AC5274730460001AA18EA60E5B6B0843475F1316187AFBCB85  BoundaryArea/UnitSegment.lean
+70ADD8387E0FA29ACDB0CCA901BF5A67AF86D5E41C57747398C8785B7883D8E6  BoundaryArea/UnitTangent.lean
+0F1A5265ED4B80AEC34DBC52E62EB5346FCFD67D7DACF6A992CE2BC319AE1B5B  BoundaryArea/Variation.lean
+66555BBCD1DC17F8BFFECECC6A9A462D6F4B58BDE7BFC8C1579C0308A6AD438C  BoundaryArea/Velocity.lean
+7007D989488B145FCF2317A1556D9AF5A0847F2F8AFC781AA18C8F0E908D1E81  BoundaryArea/VelocityHeight.lean
+B00E83F06769F157516FDB83B6D3FDAE0A6EE88AE2411C7B2F608D43CD94063D  BoundaryArea/Wall.lean
+52A358B2C2BC7C09413A3861206C83EECD048C4FE771AF876708A3BCCF455ED2  BoundaryArea/WallBent.lean
+950431CA180851F7C754132AD2299AF15CC8E0D7D3787853766F9776569DC3D4  BoundaryArea/WallContinuous.lean
+6169FF3CDDCE327752887DB28D3BDA0ADF58A926ABBDFAA8F66A0DA0C1872806  BoundaryArea/WallDerivative.lean
+C23810052B462B432720E205265AF89413F3678272B21BB37A017CF9C49B02D0  BoundaryArea/WallMetric.lean
+0095D0FF78D053DF2E99D41E11D9C90B0C577304A03CDA19162EFCFBB23F89AD  BoundaryArea/WallSmooth.lean
+08EF434C9406A3C740B838597001913E0C213B14853D8B1E8F074F2E0C6ADE3D  BoundaryArea/WallStretch.lean
+97419432C1F02E2D69A31F8704CC7EE820AC16D1BB36BF60D5337FA21A38C9FE  BoundaryArea/WallWeights.lean
+651F1E204E9F0DF4FE6D9FF471A8BC9127D3C105490D31F5B29079B2ED7B0D3A  BoundaryArea/Weak.lean
+AC0F08B9F625095FBDB11A29FCC4D2A6977F54D9154A65360BFA8C28CAFC1083  BoundaryArea/Weight8.lean
+14064DF42747D1D70F62DE864333F455E63A68C7B1CDFA0E63A95C8AB542ED1B  GeometryAudit.lean
