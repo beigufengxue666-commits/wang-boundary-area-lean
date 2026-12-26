@@ -71,7 +71,13 @@ the informal proof or its correspondence with the formal statements.
 
 ## Provenance
 
-OpenAI's ChatGPT and Codex were used extensively to develop the argument,
-write Lean code and prepare the manuscript. The author has not independently
-verified the full argument. This snapshot contains the audited sources.
-Subsequent development is outside the scope of the archived checks.
+I used OpenAI Codex to develop the Lean 4 code and to generate most of
+the manuscript, substantial parts of the proposed proof and the Python
+verification scripts.
+
+To the best of my knowledge, no part of this work has been both
+checked and understood by a human. The geometric comparison and the
+equality argument remain unverified by a human. The computational
+checks do not constitute human review.
+
+The archived checks apply only to the Lean sources in this snapshot.
