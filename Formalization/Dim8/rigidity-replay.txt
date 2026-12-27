@@ -1,0 +1,3 @@
+Reading 67 external imports for 248 local modules
+Axioms of all replayed theorems #[propext, Classical.choice, Quot.sound]
+PASS. Lean kernel replay for 248 modules, 5693 replayed declarations in the dependency closure, 4408 theorem entries including auxiliary declarations.

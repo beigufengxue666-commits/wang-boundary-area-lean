@@ -1,73 +1,43 @@
 # Wang's boundary area conjecture in dimensions four through eight
 
-Partial Lean 4 formalization accompanying Yuxuan Chen's manuscript
-*A proposed proof of Wang's boundary area conjecture in dimensions four through eight*.
+Lean 4 proofs accompanying Yuxuan Chen's [Hexagon preprint 2612.08172](https://hexagonmath.org/2612.08172).
 
-For a compact connected Riemannian manifold of dimension $n$ with nonnegative
-Ricci curvature and outward boundary principal curvatures at least $k>0$,
-the proposed bound is
+For each $n\in\{4,5,6,7,8\}$, let $(M^n,g)$ be a smooth, compact, connected Riemannian manifold with nonempty boundary. Assume $\operatorname{Ric}_g\ge 0$ and $\mathrm{II}\ge k g_{\partial M}$ for $k>0$, where $\mathrm{II}(u,v)=g(\nabla_u\nu,v)$ for the outward unit normal $\nu$. The formalized conclusion is
 
-$$k^{n-1}|\partial M| \leq |\mathbb{S}^{n-1}|.$$
+$$|\partial M|\leq \frac{|\mathbb S^{n-1}|}{k^{n-1}}.$$
 
-The conjectured equality case is the closed Euclidean ball of radius $1/k$.
+Equality holds if and only if there is a smooth diffeomorphism $F$ from $M$ to the closed Euclidean ball of radius $1/k$ with $F^*g_{\rm Eucl}=g$. The pullback identity holds on the full tangent space at boundary points.
 
-**The area and rigidity theorems in this repository are conditional.**
-The proof that the geometric hypotheses of the manuscript supply all the
-inputs to these Lean statements remains incomplete.
+## Current proofs
 
-## Where to start
+The five projects in [Formalization](Formalization) are independent. In each project, the final theorem is `BoundaryArea.RiemannianArea.riemannian_boundary_area`. The companion theorem `BoundaryArea.RiemannianArea.boundary_area` also states distance preservation and identifies the image of the boundary with the sphere.
 
-| File | Result | Scope |
-| --- | --- | --- |
-| [Eight.lean](BoundaryArea/Eight.lean) | `BoundaryArea.Eight.pair` | Scalar two-point estimate in dimension eight for positive half-length, endpoint cosines in $(0,1]$, and two arbitrary real parameters. |
-| [Scaled.lean](BoundaryArea/Scaled.lean) | `BoundaryArea.Scaled.area4` through `area8` | Area estimate at scale $k$ and an equality characterization given explicit inputs. |
-| [NoExtension.lean](BoundaryArea/NoExtension.lean) | `BoundaryArea.Four.no_extension4` | Four-dimensional result at unit scale with a Ricci sign condition and a boundary form bound. It also requires `MetricPaths` and `LocalConstruction` at each boundary point. |
-| [Shooting.lean](BoundaryArea/Shooting.lean) | `BoundaryArea.Four.shooting4` | Results on minimizing rays and boundary exits. The two extra inputs above remain in the area theorem. |
+| Dimension | Theorem | Smoothness up to the boundary | Statement and axioms | Kernel replay |
+|---|---|---|---|---|
+| 4 | [Area and rigidity](Formalization/Dim4/RiemannianArea.lean) | [Proof](Formalization/Dim4/SmoothRigidity.lean) | [Check](Formalization/Dim4/CheckRigidity.lean) · [Log](Formalization/Dim4/rigidity-check.txt) | [Replay](Formalization/Dim4/ReplayRigidity.lean) · [Log](Formalization/Dim4/rigidity-replay.txt) |
+| 5 | [Area and rigidity](Formalization/Dim5/RiemannianArea.lean) | [Proof](Formalization/Dim5/SmoothRigidity.lean) | [Check](Formalization/Dim5/CheckRigidity.lean) · [Log](Formalization/Dim5/rigidity-check.txt) | [Replay](Formalization/Dim5/ReplayRigidity.lean) · [Log](Formalization/Dim5/rigidity-replay.txt) |
+| 6 | [Area and rigidity](Formalization/Dim6/RiemannianArea.lean) | [Proof](Formalization/Dim6/SmoothRigidity.lean) | [Check](Formalization/Dim6/CheckRigidity.lean) · [Log](Formalization/Dim6/rigidity-check.txt) | [Replay](Formalization/Dim6/ReplayRigidity.lean) · [Log](Formalization/Dim6/rigidity-replay.txt) |
+| 7 | [Area and rigidity](Formalization/Dim7/RiemannianArea.lean) | [Proof](Formalization/Dim7/SmoothRigidity.lean) | [Check](Formalization/Dim7/CheckRigidity.lean) · [Log](Formalization/Dim7/rigidity-check.txt) | [Replay](Formalization/Dim7/ReplayRigidity.lean) · [Log](Formalization/Dim7/rigidity-replay.txt) |
+| 8 | [Area and rigidity](Formalization/Dim8/RiemannianArea.lean) | [Proof](Formalization/Dim8/SmoothRigidity.lean) | [Check](Formalization/Dim8/CheckRigidity.lean) · [Log](Formalization/Dim8/rigidity-check.txt) | [Replay](Formalization/Dim8/ReplayRigidity.lean) · [Log](Formalization/Dim8/rigidity-replay.txt) |
 
-The scaled theorems use data for the exit map, smoothing, Hessian comparison
-and reconstruction of the equality case. Dimension eight also uses
-`ReillyData`. Area is expressed in terms of Hausdorff measure. Identifying
-the geometric measures and supplying the comparison data for every
-manifold in the paper are among the remaining tasks. The equality
-conclusion uses a distance isometry preserving the interior.
+The theorem statements derive the intrinsic distance from the Riemannian metric. They use normalized Hausdorff measure for area and write the Ricci and second fundamental form inequalities in coordinates. Each proof starts from the geometric assumptions stated above. The two maps in the diffeomorphism are smooth up to the boundary. Conversely, the pullback identity implies length preservation. Lifting straight segments from the convex ball gives distance preservation.
 
-## Reproducing the checks
+The scope is the area inequality and its Riemannian equality case. The code uses its own proof route. The checks do not establish every intermediate claim in the preprint, its quantitative deficit estimates, or a result in higher dimensions.
 
-Use Lean **4.24.0** (via [elan](https://github.com/leanprover/elan)) and
-Mathlib **v4.24.0**, as specified in the toolchain and Lake files.
-Run these commands at the repository root with Python 3.8 or later.
+## Reproduce the checks
 
-```sh
-python verify.py
-lake update
-lake exe cache get
-python verify.py --rebuild
-```
+Use Lean 4.24.0, Mathlib v4.24.0 and PowerShell 7. From the repository root, run
 
-The first command needs only the Python standard library. It compares
-312 proof modules and `GeometryAudit.lean` against the archived SHA-256
-hashes, checks local import coverage, and validates the recorded axiom
-reports for 1,011 declarations. It does not invoke Lean. The final command
-runs the following steps and checks the fresh axiom reports.
+~~~powershell
+./Formalization/Verify.ps1 -FilesOnly
+./Formalization/Verify.ps1 -Dimensions 8 -Replay
+~~~
 
-```sh
-lake build BoundaryArea
-lake env lean GeometryAudit.lean
-lake env lean --run ReplayGeometry.lean
-```
+Omit `-Dimensions 8` to build and check all five projects. Lake fetches the pinned dependencies on first use. The separate directories reuse module names, so keep their Lean search paths separate. See [verification notes](Formalization/README.md) for the individual commands and the scope of the recorded checks.
 
-For individual theorem types and the four-dimensional dependency trace,
-run `lake env lean Statements.lean` and `lake env lean TraceFour.lean`
-after the build. Most source comments are in Chinese.
+## Version history
 
-[Archived axiom checks and hashes](geometry-verification.txt) ·
-[Kernel replay log](kernel-replay.txt)
-
-The recorded audit allows only `propext`, `Classical.choice` and
-`Quot.sound`. The replay checks the local theorem declarations and their
-dependency closure against the imported libraries. These checks address
-the precise Lean statements, including all hypotheses. They do not certify
-the informal proof or its correspondence with the formal statements.
+[Version 1](https://github.com/beigufengxue666-commits/wang-boundary-area-lean/tree/3f2fd75e4f9182f7297af2613eb759d08a540f8c) contained a partial formalization with conditional area theorems. The original root-level project and its logs remain available for readers of that version. Use the five projects above for the current results.
 
 ## Provenance
 
@@ -79,5 +49,3 @@ To the best of my knowledge, no part of this work has been both
 checked and understood by a human. The geometric comparison and the
 equality argument remain unverified by a human. The computational
 checks do not constitute human review.
-
-The archived checks apply only to the Lean sources in this snapshot.

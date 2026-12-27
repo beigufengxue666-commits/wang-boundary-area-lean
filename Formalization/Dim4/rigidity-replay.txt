@@ -1,0 +1,5 @@
+Reading 64 external imports for 407 local modules
+Shared generated theorem with identical type tangentCoordChange.congr_simp
+Shared generated theorem with identical type PiLp.normedAddCommGroup.congr_simp
+Axioms of all replayed theorems #[propext, Classical.choice, Quot.sound]
+PASS. Lean kernel replay for 407 modules, 5424 replayed declarations in the dependency closure, 4016 theorem entries including auxiliary declarations.

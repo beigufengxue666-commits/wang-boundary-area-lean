@@ -1,0 +1,61 @@
+BoundaryArea.RiemannianArea.riemannian_boundary_area.{u_1} {M : Type u_1} [TopologicalSpace M] [T2Space M]
+  [CompactSpace M] [ConnectedSpace M] [ChartedSpace (EuclideanHalfSpace 8) M]
+  [IsManifold (modelWithCornersEuclideanHalfSpace 8) (↑⊤) M]
+  [Bundle.RiemannianBundle fun y => TangentSpace (modelWithCornersEuclideanHalfSpace 8) y]
+  [H :
+    IsContMDiffRiemannianBundle (modelWithCornersEuclideanHalfSpace 8) (↑⊤) (BoundaryArea.Intrinsic.Space 8) fun y =>
+      TangentSpace (modelWithCornersEuclideanHalfSpace 8) y]
+  [Nonempty ↑(ModelWithCorners.boundary M)] {k : ℝ} (hk : 0 < k)
+  (hr :
+    ∀ (x : M) (u : TangentSpace (modelWithCornersEuclideanHalfSpace 8) x)
+      (e : Fin 8 → TangentSpace (modelWithCornersEuclideanHalfSpace 8) x),
+      Orthonormal ℝ e →
+        0 ≤ ∑ i, inner ℝ ((BoundaryArea.LC.operator (modelWithCornersEuclideanHalfSpace 8) x u) (e i)) (e i)) :
+  (∀ (x : ↑(ModelWithCorners.boundary M)) (v : TangentSpace (modelWithCornersEuclideanHalfSpace 8) ↑x),
+      BoundaryArea.Eight.height8.h ((BoundaryArea.LC.coframe (modelWithCornersEuclideanHalfSpace 8) ↑x) v) = 0 →
+        k * ‖v‖ ^ 2 ≤
+          ‖BoundaryArea.Eight.height8.raw ↑x‖⁻¹ *
+            BoundaryArea.Eight.height8.h
+              (((BoundaryArea.LC.gammaOn (BoundaryArea.LC.metricIn (modelWithCornersEuclideanHalfSpace 8) ↑x)
+                    (Set.range ↑(modelWithCornersEuclideanHalfSpace 8))
+                    (↑(extChartAt (modelWithCornersEuclideanHalfSpace 8) ↑x) ↑x))
+                  ((BoundaryArea.LC.coframe (modelWithCornersEuclideanHalfSpace 8) ↑x) v))
+                ((BoundaryArea.LC.coframe (modelWithCornersEuclideanHalfSpace 8) ↑x) v))) →
+    have A := BoundaryArea.Eight.Density.area ↑(ModelWithCorners.boundary M);
+    have S := BoundaryArea.Eight.Density.area ↑(Metric.sphere 0 1);
+    A ≤ S / k ^ 7 ∧
+      (A = S / k ^ 7 ↔
+        ∃ e,
+          ∀ (p : M) (u v : TangentSpace (modelWithCornersEuclideanHalfSpace 8) p),
+            have F := fun x => ↑(e x);
+            inner ℝ
+                (have this :=
+                  (mfderiv (modelWithCornersEuclideanHalfSpace 8)
+                      (modelWithCornersSelf ℝ (BoundaryArea.Intrinsic.Space 8)) F p)
+                    u;
+                this)
+                (have this :=
+                  (mfderiv (modelWithCornersEuclideanHalfSpace 8)
+                      (modelWithCornersSelf ℝ (BoundaryArea.Intrinsic.Space 8)) F p)
+                    v;
+                this) =
+              inner ℝ u v)
+'BoundaryArea.RiemannianArea.riemannian_boundary_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryArea.RiemannianArea.boundary_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. Verified dependencies [BoundaryArea.Explicit.boundary_area,
+ BoundaryArea.SmoothRigidity.wall_disk,
+ BoundaryArea.SmoothRigidity.centered,
+ BoundaryArea.SmoothRigidity.rigid_family,
+ BoundaryArea.SmoothRigidity.spoke_dist,
+ BoundaryArea.SmoothRigidity.representation,
+ BoundaryArea.SmoothRigidity.smooth_forward,
+ BoundaryArea.SmoothRigidity.smooth_backward,
+ BoundaryArea.SmoothRigidity.pullback,
+ BoundaryArea.SmoothRigidity.maps_interior,
+ BoundaryArea.SmoothRigidity.inside,
+ BoundaryArea.SmoothRigidity.length_image,
+ BoundaryArea.SmoothRigidity.lift_segment,
+ BoundaryArea.SmoothRigidity.isometry_of_pullback,
+ BoundaryArea.SmoothRigidity.pure_iff,
+ BoundaryArea.SmoothRigidity.round_iff,
+ BoundaryArea.RiemannianArea.boundary_area]
